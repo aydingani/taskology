@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* FullCalendar dark theme overrides */
+.calendar-wrapper .fc {
+    color: #e2e8f0;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.calendar-wrapper .fc-theme-standard td,
+.calendar-wrapper .fc-theme-standard th,
+.calendar-wrapper .fc-theme-standard .fc-scrollgrid {
+    border-color: #1e293b;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.calendar-wrapper .fc .fc-daygrid-day,
+.calendar-wrapper .fc .fc-timegrid-col {
+    background: transparent;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.calendar-wrapper .fc .fc-col-header-cell {
+    background: #0f172a;
+    color: #94a3b8;
+    font-weight: 500;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.calendar-wrapper .fc .fc-daygrid-day-number,
+.calendar-wrapper .fc .fc-timegrid-slot-label {
+    color: #64748b;
+    font-size: 0.8rem;
+}
+
+.calendar-wrapper .fc .fc-day-today {
+    background: #1e293b !important;
+}
+
+.calendar-wrapper .fc .fc-button {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+    font-size: 0.8rem;
+    padding: 0.35rem 0.75rem;
+}
+
+.calendar-wrapper .fc .fc-button:hover {
+    background: #334155;
+    border-color: #475569;
+}
+
+.calendar-wrapper .fc .fc-button-primary:not(:disabled).fc-button-active {
+    background: #3b82f6;
+    border-color: #3b82f6;
+}
+
+.calendar-wrapper .fc .fc-toolbar-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+.calendar-wrapper .fc .fc-event {
+    border-radius: 4px;
+    font-size: 0.78rem;
+    padding: 1px 4px;
+    cursor: pointer;
+}
+
+.calendar-wrapper .fc .fc-timegrid-now-indicator-line {
+    border-color: #ef4444;
 }
